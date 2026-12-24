@@ -1,79 +1,23 @@
 {
-  "last_updated": "2026-12-24T04:52:16.424222",
+  "last_updated": "2026-12-24T15:25:47.580604",
   "stations": {
-    "NOAA_DESI_HEAVENLY": {
-      "latest_screenshot": {
-        "filename": "NOAA_DESI_HEAVENLY_20261224_045216.png",
-        "path": "screenshots/NOAA_DESI_HEAVENLY_20261224_045216.png",
-        "timestamp": "2026-12-24T04:52:16",
-        "size": 348845,
-        "type": "full_page"
-      },
-      "total_screenshots": 7,
-      "all_screenshots": [
-        {
-          "filename": "NOAA_DESI_HEAVENLY_20261224_045216.png",
-          "path": "screenshots/NOAA_DESI_HEAVENLY_20261224_045216.png",
-          "timestamp": "2026-12-24T04:52:16",
-          "size": 348845,
-          "type": "full_page"
-        },
-        {
-          "filename": "NOAA_DESI_HEAVENLY_20261223_210420.png",
-          "path": "screenshots/NOAA_DESI_HEAVENLY_20261223_210420.png",
-          "timestamp": "2026-12-23T21:04:20",
-          "size": 343178,
-          "type": "full_page"
-        },
-        {
-          "filename": "NOAA_DESI_HEAVENLY_20261223_153025.png",
-          "path": "screenshots/NOAA_DESI_HEAVENLY_20261223_153025.png",
-          "timestamp": "2026-12-23T15:30:25",
-          "size": 343179,
-          "type": "full_page"
-        },
-        {
-          "filename": "NOAA_DESI_HEAVENLY_20261223_044613.png",
-          "path": "screenshots/NOAA_DESI_HEAVENLY_20261223_044613.png",
-          "timestamp": "2026-12-23T04:46:13",
-          "size": 339153,
-          "type": "full_page"
-        },
-        {
-          "filename": "NOAA_DESI_HEAVENLY_20261222_211525.png",
-          "path": "screenshots/NOAA_DESI_HEAVENLY_20261222_211525.png",
-          "timestamp": "2026-12-22T21:15:25",
-          "size": 338877,
-          "type": "full_page"
-        },
-        {
-          "filename": "NOAA_DESI_HEAVENLY_20261222_153322.png",
-          "path": "screenshots/NOAA_DESI_HEAVENLY_20261222_153322.png",
-          "timestamp": "2026-12-22T15:33:22",
-          "size": 333426,
-          "type": "full_page"
-        },
-        {
-          "filename": "NOAA_DESI_HEAVENLY_20261222_053148.png",
-          "path": "screenshots/NOAA_DESI_HEAVENLY_20261222_053148.png",
-          "timestamp": "2026-12-22T05:31:48",
-          "size": 335676,
-          "type": "full_page"
-        }
-      ],
-      "has_multiple_views": false,
-      "is_full_page": true
-    },
     "NOAA_DESI_ALPINE": {
       "latest_screenshot": {
-        "filename": "NOAA_DESI_ALPINE_20261224_045140.png",
-        "path": "screenshots/NOAA_DESI_ALPINE_20261224_045140.png",
-        "timestamp": "2026-12-24T04:51:40",
-        "size": 347431,
+        "filename": "NOAA_DESI_ALPINE_20261224_152510.png",
+        "path": "screenshots/NOAA_DESI_ALPINE_20261224_152510.png",
+        "timestamp": "2026-12-24T15:25:10",
+        "size": 349163,
         "type": "full_page"
       },
-      "total_screenshots": 7,
+      "total_screenshots": 5,
       "all_screenshots": [
+        {
+          "filename": "NOAA_DESI_ALPINE_20261224_152510.png",
+          "path": "screenshots/NOAA_DESI_ALPINE_20261224_152510.png",
+          "timestamp": "2026-12-24T15:25:10",
+          "size": 349163,
+          "type": "full_page"
+        },
         {
           "filename": "NOAA_DESI_ALPINE_20261224_045140.png",
           "path": "screenshots/NOAA_DESI_ALPINE_20261224_045140.png",
@@ -101,279 +45,6 @@
           "timestamp": "2026-12-23T04:45:38",
           "size": 341799,
           "type": "full_page"
-        },
-        {
-          "filename": "NOAA_DESI_ALPINE_20261222_211450.png",
-          "path": "screenshots/NOAA_DESI_ALPINE_20261222_211450.png",
-          "timestamp": "2026-12-22T21:14:50",
-          "size": 338414,
-          "type": "full_page"
-        },
-        {
-          "filename": "NOAA_DESI_ALPINE_20261222_153246.png",
-          "path": "screenshots/NOAA_DESI_ALPINE_20261222_153246.png",
-          "timestamp": "2026-12-22T15:32:46",
-          "size": 340858,
-          "type": "full_page"
-        },
-        {
-          "filename": "NOAA_DESI_ALPINE_20261222_053114.png",
-          "path": "screenshots/NOAA_DESI_ALPINE_20261222_053114.png",
-          "timestamp": "2026-12-22T05:31:14",
-          "size": 339051,
-          "type": "full_page"
-        }
-      ],
-      "has_multiple_views": false,
-      "is_full_page": true
-    },
-    "KNVRENO347": {
-      "latest_screenshot": {
-        "filename": "KNVRENO347_20261224_045122.png",
-        "path": "screenshots/KNVRENO347_20261224_045122.png",
-        "timestamp": "2026-12-24T04:51:22",
-        "size": 51004,
-        "type": "single"
-      },
-      "total_screenshots": 7,
-      "all_screenshots": [
-        {
-          "filename": "KNVRENO347_20261224_045122.png",
-          "path": "screenshots/KNVRENO347_20261224_045122.png",
-          "timestamp": "2026-12-24T04:51:22",
-          "size": 51004,
-          "type": "single"
-        },
-        {
-          "filename": "KNVRENO347_20261223_210325.png",
-          "path": "screenshots/KNVRENO347_20261223_210325.png",
-          "timestamp": "2026-12-23T21:03:25",
-          "size": 46247,
-          "type": "single"
-        },
-        {
-          "filename": "KNVRENO347_20261223_152931.png",
-          "path": "screenshots/KNVRENO347_20261223_152931.png",
-          "timestamp": "2026-12-23T15:29:31",
-          "size": 50665,
-          "type": "single"
-        },
-        {
-          "filename": "KNVRENO347_20261223_044518.png",
-          "path": "screenshots/KNVRENO347_20261223_044518.png",
-          "timestamp": "2026-12-23T04:45:18",
-          "size": 179324,
-          "type": "single"
-        },
-        {
-          "filename": "KNVRENO347_20261222_211430.png",
-          "path": "screenshots/KNVRENO347_20261222_211430.png",
-          "timestamp": "2026-12-22T21:14:30",
-          "size": 136965,
-          "type": "single"
-        },
-        {
-          "filename": "KNVRENO347_20261222_153228.png",
-          "path": "screenshots/KNVRENO347_20261222_153228.png",
-          "timestamp": "2026-12-22T15:32:28",
-          "size": 125616,
-          "type": "single"
-        },
-        {
-          "filename": "KNVRENO347_20261222_053056.png",
-          "path": "screenshots/KNVRENO347_20261222_053056.png",
-          "timestamp": "2026-12-22T05:30:56",
-          "size": 64307,
-          "type": "single"
-        }
-      ],
-      "has_multiple_views": false,
-      "is_full_page": false
-    },
-    "KCASQUAW15": {
-      "latest_screenshot": {
-        "filename": "KCASQUAW15_20261224_045105.png",
-        "path": "screenshots/KCASQUAW15_20261224_045105.png",
-        "timestamp": "2026-12-24T04:51:05",
-        "size": 42099,
-        "type": "single"
-      },
-      "total_screenshots": 7,
-      "all_screenshots": [
-        {
-          "filename": "KCASQUAW15_20261224_045105.png",
-          "path": "screenshots/KCASQUAW15_20261224_045105.png",
-          "timestamp": "2026-12-24T04:51:05",
-          "size": 42099,
-          "type": "single"
-        },
-        {
-          "filename": "KCASQUAW15_20261223_210253.png",
-          "path": "screenshots/KCASQUAW15_20261223_210253.png",
-          "timestamp": "2026-12-23T21:02:53",
-          "size": 42850,
-          "type": "single"
-        },
-        {
-          "filename": "KCASQUAW15_20261223_152914.png",
-          "path": "screenshots/KCASQUAW15_20261223_152914.png",
-          "timestamp": "2026-12-23T15:29:14",
-          "size": 93248,
-          "type": "single"
-        },
-        {
-          "filename": "KCASQUAW15_20261223_044452.png",
-          "path": "screenshots/KCASQUAW15_20261223_044452.png",
-          "timestamp": "2026-12-23T04:44:52",
-          "size": 176219,
-          "type": "single"
-        },
-        {
-          "filename": "KCASQUAW15_20261222_211408.png",
-          "path": "screenshots/KCASQUAW15_20261222_211408.png",
-          "timestamp": "2026-12-22T21:14:08",
-          "size": 138780,
-          "type": "single"
-        },
-        {
-          "filename": "KCASQUAW15_20261222_153207.png",
-          "path": "screenshots/KCASQUAW15_20261222_153207.png",
-          "timestamp": "2026-12-22T15:32:07",
-          "size": 68744,
-          "type": "single"
-        },
-        {
-          "filename": "KCASQUAW15_20261222_053039.png",
-          "path": "screenshots/KCASQUAW15_20261222_053039.png",
-          "timestamp": "2026-12-22T05:30:39",
-          "size": 61475,
-          "type": "single"
-        }
-      ],
-      "has_multiple_views": false,
-      "is_full_page": false
-    },
-    "KCATRUCK288": {
-      "latest_screenshot": {
-        "filename": "KCATRUCK288_20261224_045118.png",
-        "path": "screenshots/KCATRUCK288_20261224_045118.png",
-        "timestamp": "2026-12-24T04:51:18",
-        "size": 46047,
-        "type": "single"
-      },
-      "total_screenshots": 7,
-      "all_screenshots": [
-        {
-          "filename": "KCATRUCK288_20261224_045118.png",
-          "path": "screenshots/KCATRUCK288_20261224_045118.png",
-          "timestamp": "2026-12-24T04:51:18",
-          "size": 46047,
-          "type": "single"
-        },
-        {
-          "filename": "KCATRUCK288_20261223_210318.png",
-          "path": "screenshots/KCATRUCK288_20261223_210318.png",
-          "timestamp": "2026-12-23T21:03:18",
-          "size": 38801,
-          "type": "single"
-        },
-        {
-          "filename": "KCATRUCK288_20261223_152926.png",
-          "path": "screenshots/KCATRUCK288_20261223_152926.png",
-          "timestamp": "2026-12-23T15:29:26",
-          "size": 41677,
-          "type": "single"
-        },
-        {
-          "filename": "KCATRUCK288_20261223_044512.png",
-          "path": "screenshots/KCATRUCK288_20261223_044512.png",
-          "timestamp": "2026-12-23T04:45:12",
-          "size": 47831,
-          "type": "single"
-        },
-        {
-          "filename": "KCATRUCK288_20261222_211425.png",
-          "path": "screenshots/KCATRUCK288_20261222_211425.png",
-          "timestamp": "2026-12-22T21:14:25",
-          "size": 145059,
-          "type": "single"
-        },
-        {
-          "filename": "KCATRUCK288_20261222_153223.png",
-          "path": "screenshots/KCATRUCK288_20261222_153223.png",
-          "timestamp": "2026-12-22T15:32:23",
-          "size": 61872,
-          "type": "single"
-        },
-        {
-          "filename": "KCATRUCK288_20261222_053052.png",
-          "path": "screenshots/KCATRUCK288_20261222_053052.png",
-          "timestamp": "2026-12-22T05:30:52",
-          "size": 61969,
-          "type": "single"
-        }
-      ],
-      "has_multiple_views": false,
-      "is_full_page": false
-    },
-    "NOAA_DESI_RENO": {
-      "latest_screenshot": {
-        "filename": "NOAA_DESI_RENO_20261224_045158.png",
-        "path": "screenshots/NOAA_DESI_RENO_20261224_045158.png",
-        "timestamp": "2026-12-24T04:51:58",
-        "size": 356615,
-        "type": "full_page"
-      },
-      "total_screenshots": 7,
-      "all_screenshots": [
-        {
-          "filename": "NOAA_DESI_RENO_20261224_045158.png",
-          "path": "screenshots/NOAA_DESI_RENO_20261224_045158.png",
-          "timestamp": "2026-12-24T04:51:58",
-          "size": 356615,
-          "type": "full_page"
-        },
-        {
-          "filename": "NOAA_DESI_RENO_20261223_210402.png",
-          "path": "screenshots/NOAA_DESI_RENO_20261223_210402.png",
-          "timestamp": "2026-12-23T21:04:02",
-          "size": 350238,
-          "type": "full_page"
-        },
-        {
-          "filename": "NOAA_DESI_RENO_20261223_153007.png",
-          "path": "screenshots/NOAA_DESI_RENO_20261223_153007.png",
-          "timestamp": "2026-12-23T15:30:07",
-          "size": 350239,
-          "type": "full_page"
-        },
-        {
-          "filename": "NOAA_DESI_RENO_20261223_044555.png",
-          "path": "screenshots/NOAA_DESI_RENO_20261223_044555.png",
-          "timestamp": "2026-12-23T04:45:55",
-          "size": 350894,
-          "type": "full_page"
-        },
-        {
-          "filename": "NOAA_DESI_RENO_20261222_211507.png",
-          "path": "screenshots/NOAA_DESI_RENO_20261222_211507.png",
-          "timestamp": "2026-12-22T21:15:07",
-          "size": 355679,
-          "type": "full_page"
-        },
-        {
-          "filename": "NOAA_DESI_RENO_20261222_153305.png",
-          "path": "screenshots/NOAA_DESI_RENO_20261222_153305.png",
-          "timestamp": "2026-12-22T15:33:05",
-          "size": 352320,
-          "type": "full_page"
-        },
-        {
-          "filename": "NOAA_DESI_RENO_20261222_053131.png",
-          "path": "screenshots/NOAA_DESI_RENO_20261222_053131.png",
-          "timestamp": "2026-12-22T05:31:31",
-          "size": 349886,
-          "type": "full_page"
         }
       ],
       "has_multiple_views": false,
@@ -381,14 +52,21 @@
     },
     "KCAOLYMP3": {
       "latest_screenshot": {
-        "filename": "KCAOLYMP3_20261224_045114.png",
-        "path": "screenshots/KCAOLYMP3_20261224_045114.png",
-        "timestamp": "2026-12-24T04:51:14",
-        "size": 59826,
+        "filename": "KCAOLYMP3_20261224_152441.png",
+        "path": "screenshots/KCAOLYMP3_20261224_152441.png",
+        "timestamp": "2026-12-24T15:24:41",
+        "size": 45169,
         "type": "single"
       },
-      "total_screenshots": 7,
+      "total_screenshots": 5,
       "all_screenshots": [
+        {
+          "filename": "KCAOLYMP3_20261224_152441.png",
+          "path": "screenshots/KCAOLYMP3_20261224_152441.png",
+          "timestamp": "2026-12-24T15:24:41",
+          "size": 45169,
+          "type": "single"
+        },
         {
           "filename": "KCAOLYMP3_20261224_045114.png",
           "path": "screenshots/KCAOLYMP3_20261224_045114.png",
@@ -416,42 +94,175 @@
           "timestamp": "2026-12-23T04:45:06",
           "size": 176723,
           "type": "single"
-        },
+        }
+      ],
+      "has_multiple_views": false,
+      "is_full_page": false
+    },
+    "KCASQUAW15": {
+      "latest_screenshot": {
+        "filename": "KCASQUAW15_20261224_152430.png",
+        "path": "screenshots/KCASQUAW15_20261224_152430.png",
+        "timestamp": "2026-12-24T15:24:30",
+        "size": 45132,
+        "type": "single"
+      },
+      "total_screenshots": 5,
+      "all_screenshots": [
         {
-          "filename": "KCAOLYMP3_20261222_211419.png",
-          "path": "screenshots/KCAOLYMP3_20261222_211419.png",
-          "timestamp": "2026-12-22T21:14:19",
-          "size": 141959,
+          "filename": "KCASQUAW15_20261224_152430.png",
+          "path": "screenshots/KCASQUAW15_20261224_152430.png",
+          "timestamp": "2026-12-24T15:24:30",
+          "size": 45132,
           "type": "single"
         },
         {
-          "filename": "KCAOLYMP3_20261222_153218.png",
-          "path": "screenshots/KCAOLYMP3_20261222_153218.png",
-          "timestamp": "2026-12-22T15:32:18",
-          "size": 124047,
+          "filename": "KCASQUAW15_20261224_045105.png",
+          "path": "screenshots/KCASQUAW15_20261224_045105.png",
+          "timestamp": "2026-12-24T04:51:05",
+          "size": 42099,
           "type": "single"
         },
         {
-          "filename": "KCAOLYMP3_20261222_053047.png",
-          "path": "screenshots/KCAOLYMP3_20261222_053047.png",
-          "timestamp": "2026-12-22T05:30:47",
-          "size": 62557,
+          "filename": "KCASQUAW15_20261223_210253.png",
+          "path": "screenshots/KCASQUAW15_20261223_210253.png",
+          "timestamp": "2026-12-23T21:02:53",
+          "size": 42850,
+          "type": "single"
+        },
+        {
+          "filename": "KCASQUAW15_20261223_152914.png",
+          "path": "screenshots/KCASQUAW15_20261223_152914.png",
+          "timestamp": "2026-12-23T15:29:14",
+          "size": 93248,
+          "type": "single"
+        },
+        {
+          "filename": "KCASQUAW15_20261223_044452.png",
+          "path": "screenshots/KCASQUAW15_20261223_044452.png",
+          "timestamp": "2026-12-23T04:44:52",
+          "size": 176219,
           "type": "single"
         }
       ],
       "has_multiple_views": false,
       "is_full_page": false
     },
-    "KNVRENO1473": {
+    "KNVRENO347": {
       "latest_screenshot": {
-        "filename": "KNVRENO1473_20261224_045109.png",
-        "path": "screenshots/KNVRENO1473_20261224_045109.png",
-        "timestamp": "2026-12-24T04:51:09",
-        "size": 59950,
+        "filename": "KNVRENO347_20261224_152452.png",
+        "path": "screenshots/KNVRENO347_20261224_152452.png",
+        "timestamp": "2026-12-24T15:24:52",
+        "size": 52064,
         "type": "single"
       },
-      "total_screenshots": 7,
+      "total_screenshots": 5,
       "all_screenshots": [
+        {
+          "filename": "KNVRENO347_20261224_152452.png",
+          "path": "screenshots/KNVRENO347_20261224_152452.png",
+          "timestamp": "2026-12-24T15:24:52",
+          "size": 52064,
+          "type": "single"
+        },
+        {
+          "filename": "KNVRENO347_20261224_045122.png",
+          "path": "screenshots/KNVRENO347_20261224_045122.png",
+          "timestamp": "2026-12-24T04:51:22",
+          "size": 51004,
+          "type": "single"
+        },
+        {
+          "filename": "KNVRENO347_20261223_210325.png",
+          "path": "screenshots/KNVRENO347_20261223_210325.png",
+          "timestamp": "2026-12-23T21:03:25",
+          "size": 46247,
+          "type": "single"
+        },
+        {
+          "filename": "KNVRENO347_20261223_152931.png",
+          "path": "screenshots/KNVRENO347_20261223_152931.png",
+          "timestamp": "2026-12-23T15:29:31",
+          "size": 50665,
+          "type": "single"
+        },
+        {
+          "filename": "KNVRENO347_20261223_044518.png",
+          "path": "screenshots/KNVRENO347_20261223_044518.png",
+          "timestamp": "2026-12-23T04:45:18",
+          "size": 179324,
+          "type": "single"
+        }
+      ],
+      "has_multiple_views": false,
+      "is_full_page": false
+    },
+    "NOAA_DESI_HEAVENLY": {
+      "latest_screenshot": {
+        "filename": "NOAA_DESI_HEAVENLY_20261224_152547.png",
+        "path": "screenshots/NOAA_DESI_HEAVENLY_20261224_152547.png",
+        "timestamp": "2026-12-24T15:25:47",
+        "size": 354795,
+        "type": "full_page"
+      },
+      "total_screenshots": 5,
+      "all_screenshots": [
+        {
+          "filename": "NOAA_DESI_HEAVENLY_20261224_152547.png",
+          "path": "screenshots/NOAA_DESI_HEAVENLY_20261224_152547.png",
+          "timestamp": "2026-12-24T15:25:47",
+          "size": 354795,
+          "type": "full_page"
+        },
+        {
+          "filename": "NOAA_DESI_HEAVENLY_20261224_045216.png",
+          "path": "screenshots/NOAA_DESI_HEAVENLY_20261224_045216.png",
+          "timestamp": "2026-12-24T04:52:16",
+          "size": 348845,
+          "type": "full_page"
+        },
+        {
+          "filename": "NOAA_DESI_HEAVENLY_20261223_210420.png",
+          "path": "screenshots/NOAA_DESI_HEAVENLY_20261223_210420.png",
+          "timestamp": "2026-12-23T21:04:20",
+          "size": 343178,
+          "type": "full_page"
+        },
+        {
+          "filename": "NOAA_DESI_HEAVENLY_20261223_153025.png",
+          "path": "screenshots/NOAA_DESI_HEAVENLY_20261223_153025.png",
+          "timestamp": "2026-12-23T15:30:25",
+          "size": 343179,
+          "type": "full_page"
+        },
+        {
+          "filename": "NOAA_DESI_HEAVENLY_20261223_044613.png",
+          "path": "screenshots/NOAA_DESI_HEAVENLY_20261223_044613.png",
+          "timestamp": "2026-12-23T04:46:13",
+          "size": 339153,
+          "type": "full_page"
+        }
+      ],
+      "has_multiple_views": false,
+      "is_full_page": true
+    },
+    "KNVRENO1473": {
+      "latest_screenshot": {
+        "filename": "KNVRENO1473_20261224_152435.png",
+        "path": "screenshots/KNVRENO1473_20261224_152435.png",
+        "timestamp": "2026-12-24T15:24:35",
+        "size": 64371,
+        "type": "single"
+      },
+      "total_screenshots": 5,
+      "all_screenshots": [
+        {
+          "filename": "KNVRENO1473_20261224_152435.png",
+          "path": "screenshots/KNVRENO1473_20261224_152435.png",
+          "timestamp": "2026-12-24T15:24:35",
+          "size": 64371,
+          "type": "single"
+        },
         {
           "filename": "KNVRENO1473_20261224_045109.png",
           "path": "screenshots/KNVRENO1473_20261224_045109.png",
@@ -479,26 +290,103 @@
           "timestamp": "2026-12-23T04:45:00",
           "size": 126135,
           "type": "single"
+        }
+      ],
+      "has_multiple_views": false,
+      "is_full_page": false
+    },
+    "NOAA_DESI_RENO": {
+      "latest_screenshot": {
+        "filename": "NOAA_DESI_RENO_20261224_152529.png",
+        "path": "screenshots/NOAA_DESI_RENO_20261224_152529.png",
+        "timestamp": "2026-12-24T15:25:29",
+        "size": 358283,
+        "type": "full_page"
+      },
+      "total_screenshots": 5,
+      "all_screenshots": [
+        {
+          "filename": "NOAA_DESI_RENO_20261224_152529.png",
+          "path": "screenshots/NOAA_DESI_RENO_20261224_152529.png",
+          "timestamp": "2026-12-24T15:25:29",
+          "size": 358283,
+          "type": "full_page"
         },
         {
-          "filename": "KNVRENO1473_20261222_211413.png",
-          "path": "screenshots/KNVRENO1473_20261222_211413.png",
-          "timestamp": "2026-12-22T21:14:13",
-          "size": 64855,
+          "filename": "NOAA_DESI_RENO_20261224_045158.png",
+          "path": "screenshots/NOAA_DESI_RENO_20261224_045158.png",
+          "timestamp": "2026-12-24T04:51:58",
+          "size": 356615,
+          "type": "full_page"
+        },
+        {
+          "filename": "NOAA_DESI_RENO_20261223_210402.png",
+          "path": "screenshots/NOAA_DESI_RENO_20261223_210402.png",
+          "timestamp": "2026-12-23T21:04:02",
+          "size": 350238,
+          "type": "full_page"
+        },
+        {
+          "filename": "NOAA_DESI_RENO_20261223_153007.png",
+          "path": "screenshots/NOAA_DESI_RENO_20261223_153007.png",
+          "timestamp": "2026-12-23T15:30:07",
+          "size": 350239,
+          "type": "full_page"
+        },
+        {
+          "filename": "NOAA_DESI_RENO_20261223_044555.png",
+          "path": "screenshots/NOAA_DESI_RENO_20261223_044555.png",
+          "timestamp": "2026-12-23T04:45:55",
+          "size": 350894,
+          "type": "full_page"
+        }
+      ],
+      "has_multiple_views": false,
+      "is_full_page": true
+    },
+    "KCATRUCK288": {
+      "latest_screenshot": {
+        "filename": "KCATRUCK288_20261224_152447.png",
+        "path": "screenshots/KCATRUCK288_20261224_152447.png",
+        "timestamp": "2026-12-24T15:24:47",
+        "size": 46589,
+        "type": "single"
+      },
+      "total_screenshots": 5,
+      "all_screenshots": [
+        {
+          "filename": "KCATRUCK288_20261224_152447.png",
+          "path": "screenshots/KCATRUCK288_20261224_152447.png",
+          "timestamp": "2026-12-24T15:24:47",
+          "size": 46589,
           "type": "single"
         },
         {
-          "filename": "KNVRENO1473_20261222_153213.png",
-          "path": "screenshots/KNVRENO1473_20261222_153213.png",
-          "timestamp": "2026-12-22T15:32:13",
-          "size": 64577,
+          "filename": "KCATRUCK288_20261224_045118.png",
+          "path": "screenshots/KCATRUCK288_20261224_045118.png",
+          "timestamp": "2026-12-24T04:51:18",
+          "size": 46047,
           "type": "single"
         },
         {
-          "filename": "KNVRENO1473_20261222_053043.png",
-          "path": "screenshots/KNVRENO1473_20261222_053043.png",
-          "timestamp": "2026-12-22T05:30:43",
-          "size": 66981,
+          "filename": "KCATRUCK288_20261223_210318.png",
+          "path": "screenshots/KCATRUCK288_20261223_210318.png",
+          "timestamp": "2026-12-23T21:03:18",
+          "size": 38801,
+          "type": "single"
+        },
+        {
+          "filename": "KCATRUCK288_20261223_152926.png",
+          "path": "screenshots/KCATRUCK288_20261223_152926.png",
+          "timestamp": "2026-12-23T15:29:26",
+          "size": 41677,
+          "type": "single"
+        },
+        {
+          "filename": "KCATRUCK288_20261223_044512.png",
+          "path": "screenshots/KCATRUCK288_20261223_044512.png",
+          "timestamp": "2026-12-23T04:45:12",
+          "size": 47831,
           "type": "single"
         }
       ],
